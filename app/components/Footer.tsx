@@ -24,7 +24,7 @@ const companyLinks = [
 ];
 
 const emails = [
-  'support@micasadoor.com',
+  'maheshtimber1985@gmail.com',
 ];
 
 export default function Footer() {
@@ -119,8 +119,8 @@ export default function Footer() {
                 {/* Phone */}
                 <div className={styles.contactBlock}>
                   <span className={styles.contactLabel}>Customer Care</span>
-                  <a href="tel:+918898903436" className={styles.phoneLink}>
-                    +91 88989 03436
+                  <a href="tel:+919833099888" className={styles.phoneLink}>
+                    +91 98330 99888
                   </a>
                 </div>
 

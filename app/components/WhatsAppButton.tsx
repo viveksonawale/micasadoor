@@ -4,12 +4,12 @@ import React from "react";
 import styles from "./WhatsAppButton.module.css";
 
 export default function WhatsAppButton() {
-  const phoneNumber = "918898903436";
+  const phoneNumber = "919833099888";
   const message = encodeURIComponent(
     "Hi MICASA Doors, I would like to inquire about your precision engineered doors and frames."
   );
   const whatsappUrl = `https://wa.me/${phoneNumber}?text=${message}`;
-  const emailUrl = "mailto:support@micasadoor.com";
+  const emailUrl = "mailto:maheshtimber1985@gmail.com";
 
   return (
     <div className={styles.floatingStack}>
@@ -19,7 +19,7 @@ export default function WhatsAppButton() {
         target="_blank"
         rel="noopener noreferrer"
         className={styles.whatsappWrapper}
-        aria-label="Chat with MICASA on WhatsApp (+91 88989 03436)"
+        aria-label="Chat with MICASA on WhatsApp (+91 98330 99888)"
       >
         <div className={styles.tooltip} aria-hidden="true">
           <span className={styles.tooltipDot} />

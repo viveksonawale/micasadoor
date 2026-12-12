@@ -121,21 +121,15 @@ export default function CallToActionSection({ className }: { className?: string 
 
           <div className={styles.contactBlock}>
             <span className={styles.contactLabel}>Email ID</span>
-            <a href="mailto:support@micasadoor.com" className={styles.contactValue}>
-              support@micasadoor.com
-            </a>
-            <a href="mailto:divyang.bhanushali@micasadoor.com" className={styles.contactValue}>
-              divyang.bhanushali@micasadoor.com
-            </a>
-            <a href="mailto:rahul.dey@micasadoor.com" className={styles.contactValue}>
-              rahul.dey@micasadoor.com
+            <a href="mailto:maheshtimber1985@gmail.com" className={styles.contactValue}>
+              maheshtimber1985@gmail.com
             </a>
           </div>
 
           <div className={styles.contactBlock}>
             <span className={styles.contactLabel}>Contact Number</span>
-            <a href="tel:+918898903436" className={styles.contactValue}>
-              +91 88989 03436
+            <a href="tel:+919833099888" className={styles.contactValue}>
+              +91 98330 99888
             </a>
           </div>
 

@@ -185,7 +185,7 @@ export default function AboutPage() {
                   <AnimatedOfficeHeading title="Head Office" />
                   <p className={styles.officeAddress}>
                     Ladiwala Compound, Durga Mandir Lane, Mumbai,<br />
-                     Maharashtra - 400 072
+                    Maharashtra - 400 072
                   </p>
                 </div>
                 <div className={styles.mapContainer}>
@@ -245,7 +245,7 @@ export default function AboutPage() {
         </section>
 
         {/* Leadership Section */}
-        <section className={styles.leadershipSection}>
+        {/* <section className={styles.leadershipSection}>
           <div className={styles.container}>
             <div className={styles.headerWrapper}>
               <NewSectionEyebrow label="02 LEADERSHIP" />
@@ -273,7 +273,7 @@ export default function AboutPage() {
               </div>
             </div>
           </div>
-        </section>
+        </section> */}
 
         {/* Call to Action Section */}
         <CallToActionSection />
