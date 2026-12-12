@@ -10,7 +10,8 @@
   gap: 10px;
 }
 
-:global(.mobile-menu-open) .floatingStack {
+:global(.mobile-menu-open) .floatingStack,
+:global(body:has([data-under-construction="true"])) .floatingStack {
   display: none !important;
 }
 
